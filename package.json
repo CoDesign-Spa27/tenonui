@@ -1,0 +1,34 @@
+{
+  "name": "tenon-ui",
+  "private": true,
+  "description": "Free, open-source interface components for AI agents, built on Base UI.",
+  "license": "MIT",
+  "homepage": "https://tenonui.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CoDesign-Spa27/tenon-ui.git"
+  },
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@base-ui/react": "1.9.0",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "github-slugger": "^2.0.0",
+    "motion": "14.1.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tailwind-merge": "3.7.0",
+    "tw-animate-css": "1.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "6.0.3"
+  }
+}
