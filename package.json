@@ -6,7 +6,7 @@
   "homepage": "https://tenonui.xyz",
   "repository": {
     "type": "git",
-    "url": "https://github.com/CoDesign-Spa27/tenon-ui.git"
+    "url": "https://github.com/CoDesign-Spa27/tenonui.git"
   },
   "type": "module",
   "scripts": {

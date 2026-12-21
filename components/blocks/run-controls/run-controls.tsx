@@ -318,7 +318,7 @@ export function RunControls({
               transition={reduce ? { duration: 0 } : resize}
               className="overflow-hidden"
             >
-              <div className="well-inset flex min-w-0 flex-col gap-2 bg-surface px-3 py-2.5 shadow-[0_0_0_1px_var(--border)]">
+              <div className="well-inset m-px flex min-w-0 flex-col gap-2 bg-surface px-3 py-2.5 shadow-[0_0_0_1px_var(--border)]">
                 <p className="flex min-w-0 items-start gap-2 text-small leading-5 text-fg">
                   <AlertIcon aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-fg-muted" />
                   <span className="min-w-0">

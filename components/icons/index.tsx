@@ -410,7 +410,7 @@ export function ShieldIcon(props: IconProps) {
 }
 
 /** Open in a new tab: an arrow leaving its box. Follows Lucide's external-link (ISC). */
-const categoryGlyphs = {
+export const categoryGlyphs = {
   conversation: {
     shape:
       "M7 4h10a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-5l-4.2 3.4a.5.5 0 0 1-.8-.4v-3a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3Z",
